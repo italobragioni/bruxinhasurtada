@@ -1,7 +1,12 @@
 # Rotina diária @bruxinhasurtada
 
 Agenda 20 Reels por dia na @bruxinhasurtada (Instagram, vidIQ platformAccountId `30102984625973386`),
-um vídeo a cada 2 minutos (America/Sao_Paulo, -03:00). Horários: ver `horarios` em `fila.json`.
+em 2 lotes, um vídeo a cada 2 minutos (America/Sao_Paulo, -03:00):
+
+- Lote 1: 11:00, 11:02, ..., 11:18 (10 vídeos)
+- Lote 2: 16:00, 16:02, ..., 16:18 (10 vídeos)
+
+Os 10 com mais visualizações vão no lote 1, os outros 10 no lote 2.
 
 Perfis de origem (todos do Italo): `biscoitonoelito`, `dannttezueiro`, `geladonatv`, `oscarrisonho`, `risadinhatv_`.
 Ordem: **os de mais visualizações primeiro** (`engagement.playCount` do Apify), entre os que ainda não foram postados.
