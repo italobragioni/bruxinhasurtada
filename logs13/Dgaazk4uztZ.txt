@@ -1,0 +1,2 @@
+area: crop=720:594:0:456,
+ok: videos/bruxinha_Dgaazk4uztZ.mp4

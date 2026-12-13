@@ -1,0 +1,4 @@
+area: crop=720:756:0:455,
+marca biscoitonoelito_v2 em 74,603 (score 0.95) -> trocando pelo @
+marca biscoitonoelito_v2 em 479,223 (score 0.78) -> trocando pelo @
+ok: videos/bruxinha_Dg3Jht7CZlX.mp4
