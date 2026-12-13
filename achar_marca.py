@@ -49,5 +49,12 @@ for nome, tp, tw, th in marcas:
     if not fixos:
         print("MOVEL", nome); sys.exit(0)               # marca se mexe: delogo fixo não resolve
     for g in fixos:
-        saida.append(f'{g["x"]} {g["y"]} {tw} {th} {g["s"]:.2f} {nome}')
-print("\n".join(saida))
+        saida.append((g["s"], g["x"], g["y"], tw, th, nome))
+# Variações da mesma marca podem achar o mesmo lugar: fica só a de maior score em cada lugar
+final = []
+for s, x, y, w, h, nome in sorted(saida, reverse=True):
+    if any(min(x + w, X2 + W2) - max(x, X2) > 0.3 * min(w, W2) and min(y + h, Y2 + H2) - max(y, Y2) > 0.3 * min(h, H2)
+           for _, X2, Y2, W2, H2, _ in final):
+        continue
+    final.append((s, x, y, w, h, nome))
+print("\n".join(f"{x} {y} {w} {h} {s:.2f} {nome}" for s, x, y, w, h, nome in final))
